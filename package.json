@@ -1,0 +1,8 @@
+{
+  "name": "pm-internship-recommender",
+  "version": "1.0.0",
+  "description": "Personalized internship recommendation system for youth in India",
+  "scripts": {
+    "start": "echo 'No server needed for static site'"
+  }
+}
